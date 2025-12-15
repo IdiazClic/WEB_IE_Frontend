@@ -1,0 +1,16 @@
+// Ejemplo conceptual con Firebase SDK
+import { signInWithEmailAndPassword } from "firebase/auth";
+
+const handleLogin = async (email, password) => {
+  try {
+    const userCredential = await signInWithEmailAndPassword(auth, email, password);
+    const user = userCredential.user;
+    // OBTENER ROL DEL BACKEND
+    // Aquí, se llama a tu Backend API con el token de Firebase para obtener el rol.
+    const response = await fetch('/api/user/role?uid=' + user.uid);
+    const userData = await response.json();
+    return userData.rol; // 'Administrador'
+  } catch (error) {
+    console.error("Error de login:", error.message);
+  }
+};

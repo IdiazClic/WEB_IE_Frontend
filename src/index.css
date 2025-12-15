@@ -1,0 +1,106 @@
+/* ======================================================= */
+/* C:\Users\Usuario\WEB_IE\frontend\src\index.css - FINAL */
+/* ======================================================= */
+
+/* 1. PALETA DE COLORES Y RESET GLOBAL (PRIORIZANDO TUS ESTILOS) */
+:root {
+  /* Definición de la paleta de colores de la I.E. */
+  --color-principal: #0056b3; /* Azul Institucional (Usado en Header y Fondo de Ubicación) */
+  --color-primario: #007bff;  /* Azul más brillante (Botones, Enlaces) - Añadido para consistencia */
+  --color-secundario: #dc3545; /* Rojo/Granate (para énfasis y alertas) */
+  --color-fondo-claro: #f8f9fa; /* Gris muy claro (Fondo de la web) */
+  --color-texto-oscuro: #343a40; /* Texto principal */
+  --color-blanco: #ffffff; 
+  
+  /* Estilos de Vite que puedes mantener */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+}
+
+/* Reset básico para el modelo de caja */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. ESTILOS DE BODY Y LAYOUT PRINCIPAL (QUITANDO EL CENTRADO FORZADO DE VITE) */
+
+body {
+  margin: 0;
+  /* Eliminamos: display: flex; place-items: center; min-width: 320px; min-height: 100vh; */
+  
+  /* Nuevos estilos para la I.E. */
+  font-family: 'Roboto', 'Arial', sans-serif; 
+  background-color: var(--color-fondo-claro); /* Fondo claro para toda la web */
+  color: var(--color-texto-oscuro);
+  line-height: 1.6;
+  min-height: 100vh; /* Asegura que el footer se quede abajo */
+}
+
+/* 3. CLASES DE UTILIDAD */
+
+/* Contenedor principal para centrar contenido (útil en InicioPage, QuienesSomos, etc.) */
+.container {
+  max-width: 1200px;
+  margin: 0 auto; /* Centra el contenido */
+  padding: 0 20px;
+}
+
+/* 4. ESTILOS DE TIPOGRAFÍA */
+
+h1, h2, h3, h4 {
+  color: var(--color-principal);
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+/* Estilos de los enlaces (a) */
+a {
+  color: var(--color-principal);
+  text-decoration: none;
+  transition: color 0.3s;
+  font-weight: 500;
+}
+
+a:hover {
+  color: var(--color-secundario);
+  text-decoration: underline;
+}
+
+/* 5. ESTILOS DE BOTONES */
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  /* Usamos los colores definidos */
+  background-color: var(--color-principal); 
+  color: var(--color-blanco);
+  cursor: pointer;
+  transition: background-color 0.25s, border-color 0.25s;
+}
+
+button:hover {
+  background-color: var(--color-secundario);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto var(--color-principal);
+}
+
+/* 6. MANEJO DE VITE LIGHT/DARK MODE (Mantenemos la lógica de Vite) */
+@media (prefers-color-scheme: light) {
+  /* En modo Light, Vite usaba estos colores, los ajustamos a tus variables */
+  :root {
+    color: var(--color-texto-oscuro);
+    background-color: var(--color-fondo-claro);
+  }
+}
