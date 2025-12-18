@@ -218,7 +218,7 @@ function ContactoPage() {
                     <h3 style={{ color: 'white', borderBottom: '1px solid white', paddingBottom: '10px', marginBottom: '15px' }}>
                         Información de Ubicación
                     </h3>
-                    <p style={{ marginBottom: '5px' }}>📞 Teléfono: (044) XXX XXX</p>
+                    <p style={{ marginBottom: '5px' }}>📞 Teléfono: (044) 445 328</p>
                     <p style={{ marginBottom: '5px' }}>✉️ Email: contacto@webie.edu.pe</p>
                     <p style={{ marginBottom: '20px' }}>📍 Dirección: Av. Principal #123, La Esperanza</p>
                     
@@ -237,5 +237,6 @@ function ContactoPage() {
         </div>
     );
 }
+
 
 export default ContactoPage;
