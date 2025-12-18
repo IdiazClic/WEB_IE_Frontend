@@ -16,7 +16,7 @@ function QuienesSomosPage() {
     // Datos de prueba para garantizar la visualización
     const defaultSettings = { 
         mision: 'Somos una institución educativa que forma estudiantes con sólidos valores y competencias académicas, comprometidos con el desarrollo local, enfocada en la excelencia y el bienestar integral de la comunidad educativa.', 
-        vision: 'Ser una institución líder en la UGEL 02, reconocida por su excelencia educativa, innovación pedagógica y solidez en la formación ciudadana, proyectada al 2030.', 
+        vision: 'Ser una institución líder, reconocida por su excelencia educativa, innovación pedagógica y solidez en la formación ciudadana, proyectada al 2030.', 
         historia_detallada: 'La I.E. fue fundada en 1985 bajo la dirección de la Sra. María Pérez, con el objetivo de brindar educación de calidad en La Esperanza. Desde entonces, nuestra historia es un compromiso constante con la excelencia educativa y el progreso de nuestra comunidad. A lo largo de los años, hemos ampliado nuestra infraestructura y adoptado nuevas metodologías para adaptarnos a los retos del siglo XXI. Curabitur sodales ligula in libero. Curabitur sodales ligula in libero.',
         directoras: {
             "2010-2015": "Sra. Elena P. Rivas",
@@ -219,5 +219,6 @@ function QuienesSomosPage() {
         </div>
     );
 }
+
 
 export default QuienesSomosPage;
